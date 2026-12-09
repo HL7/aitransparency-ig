@@ -17,10 +17,10 @@ WARNING: DocumentReference/ModelCard-sample-CHAI-binary: DocumentReference.conte
 WARNING: DocumentReference/ModelCard-sample-CHAI-binary: DocumentReference.content[1].attachment.url: No definition could be found for URL value 'Binary/ModelCard-sample-CHAI-binary-pdf'
 
 # 08 These are made up codesystems for examples
-WARNING: Observation/f206: Observation.code.coding[0].system: A definition for CodeSystem 'http://example.org/codes/foobar' could not be found, so the code cannot be validated
-WARNING: Observation/glasgow: Observation.component[0].value.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'http://example.org/codes' could not be found, so the code cannot be validated
-WARNING: Observation/glasgow: Observation.component[1].value.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'http://example.org/codes' could not be found, so the code cannot be validated
-WARNING: Observation/glasgow: Observation.component[2].value.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'http://example.org/codes' could not be found, so the code cannot be validated
+WARNING: Observation/f206: Observation.code.coding[0].system: A definition for the code system 'http://example.org/codes/foobar' could not be found, so this coding was not checked. The CodeableConcept is still valid: another coding is in the value set
+WARNING: Observation/glasgow: Observation.component[0].value.ofType(CodeableConcept).coding[0].system: A definition for the code system 'http://example.org/codes' could not be found, so this coding was not checked. The CodeableConcept is still valid: another coding is in the value set
+WARNING: Observation/glasgow: Observation.component[1].value.ofType(CodeableConcept).coding[0].system: A definition for the code system 'http://example.org/codes' could not be found, so this coding was not checked. The CodeableConcept is still valid: another coding is in the value set
+WARNING: Observation/glasgow: Observation.component[2].value.ofType(CodeableConcept).coding[0].system: A definition for the code system 'http://example.org/codes' could not be found, so this coding was not checked. The CodeableConcept is still valid: another coding is in the value set
 
 # 09 known issue in an examples, where the examples are simply illustrative and only used as references
 WARNING: Observation/glasgow: Observation.value.ofType(Quantity): UCUM Codes that contain human readable annotations like {score} can be misleading (e.g. they are ignored when comparing units). Best Practice is not to depend on annotations in the UCUM code, so this usage should be checked, and the Quantity.unit SHOULD contain the annotation
