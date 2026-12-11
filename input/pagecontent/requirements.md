@@ -66,9 +66,9 @@ For a given FHIR Resource, a Resource that has been influenced by AI **SHALL** h
 
 ##### Using Provenance (available when recorded)
 
-For a given FHIR Resource (e.g. Observation with id of 1234), a search on Provenance.target for the value of your FHIR Resource will indicate all Provenance. Further refine that search to only those Provenance with a `.reason` code of `AIAST`.
+For a given FHIR Resource (e.g. Observation with id of 1234), a search on Provenance.target for the value of your FHIR Resource will indicate all Provenance. Further refine that search to only AI Provenance, i.e. those with an agent in the role `Artificial-Intelligence`, which the [AI Provenance profile](StructureDefinition-AI-Provenance.html) requires. (FHIR R4 defines no `reason` search parameter on Provenance.)
 
-> GET [base]/Provenance?target=Observation/1234&reason=AIAST
+> GET [base]/Provenance?target=Observation/1234&agent-role=http://terminology.hl7.org/CodeSystem/AIdeviceTypeCS|Artificial-Intelligence
 
 If results are returned, the Provenance will explain how AI was used. See details below.
 
