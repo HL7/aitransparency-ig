@@ -56,6 +56,6 @@ Description: "An AI Provenance is a record of the use of an AI model in generati
 
 Invariant: ai-target-aiast
 Description: "Every target resource shall be labeled with the AIAST (Artificial Intelligence asserted) security label."
-Severity: #warning
+Severity: #error
 // resolve() only evaluates when the target resource is available (e.g., contained or in the same Bundle)
 Expression: "target.all(resolve().empty() or resolve().meta.security.where(system = 'http://terminology.hl7.org/CodeSystem/v3-ObservationValue' and code = 'AIAST').exists())"
